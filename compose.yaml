@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_PASSWORD: practice
+      POSTGRES_DB: energy
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - price_data:/var/lib/postgresql
+
+volumes:
+  price_data:
